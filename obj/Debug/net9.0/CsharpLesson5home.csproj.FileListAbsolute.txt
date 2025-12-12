@@ -1,0 +1,14 @@
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\bin\Debug\net9.0\CsharpLesson5home.exe
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\bin\Debug\net9.0\CsharpLesson5home.deps.json
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\bin\Debug\net9.0\CsharpLesson5home.runtimeconfig.json
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\bin\Debug\net9.0\CsharpLesson5home.dll
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\bin\Debug\net9.0\CsharpLesson5home.pdb
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\obj\Debug\net9.0\CsharpLesson5home.GeneratedMSBuildEditorConfig.editorconfig
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\obj\Debug\net9.0\CsharpLesson5home.AssemblyInfoInputs.cache
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\obj\Debug\net9.0\CsharpLesson5home.AssemblyInfo.cs
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\obj\Debug\net9.0\CsharpLesson5home.csproj.CoreCompileInputs.cache
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\obj\Debug\net9.0\CsharpLesson5home.dll
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\obj\Debug\net9.0\refint\CsharpLesson5home.dll
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\obj\Debug\net9.0\CsharpLesson5home.pdb
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\obj\Debug\net9.0\CsharpLesson5home.genruntimeconfig.cache
+D:\2025-2026\Softclub\Kursiasharp\Mohiavval\CsharpLesson5home\obj\Debug\net9.0\ref\CsharpLesson5home.dll
